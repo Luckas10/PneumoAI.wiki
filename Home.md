@@ -35,7 +35,7 @@ Detectar anomalias ou características em imagens médicas utilizando Inteligên
 ## 2. Descrição Detalhada do Projeto
 
 **O que é o projeto?**  
-O projeto consiste no desenvolvimento de uma API baseada em Inteligência Artificial, cujo objetivo é auxiliar médicos e outros profissionais da área da saúde na análise de imagens médicas — como radiografias do tórax — para detectar sinais de pneumonia. A solução visa identificar não apenas a presença da doença, mas também o tipo específico de pneumonia (bacteriana, viral, etc.).
+O projeto consiste no desenvolvimento de uma API baseada em Inteligência Artificial, cujo objetivo é auxiliar médicos e outros profissionais da área da saúde na análise de imagens médicas — como radiografias do tórax — para detectar sinais de pneumonia.
 
 ### 2.1 Funcionalidades Principais
 
